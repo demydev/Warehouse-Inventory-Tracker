@@ -1,2 +1,9 @@
 node_modules
 cheat-sheet.txt
+venv/
+__pycache__/
+.env
+
+# ignore live databases, but keep the demo one
+*.db
+!demo.db
