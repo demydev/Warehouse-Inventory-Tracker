@@ -22,7 +22,7 @@ class Product(ProductIn):
     id: int
     created_at: datetime
 
-products: list[Product] = []   # temporary in-memory "database"
+products: list[Product] = []   
 
 @app.post("/products")
 def create_product(data: ProductIn) -> Product:
