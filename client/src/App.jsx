@@ -124,7 +124,7 @@ export default function App() {
         </section>
 
         <section className="panel" aria-labelledby="list-title">
-          <h2 id="list-title">Stock</h2>
+          <h2 id="list-title" className="list-title" >Stock</h2>
 
           {loading && <p className="message">Loading products…</p>}
           {loadError && <p className="message error" role="alert">{loadError}</p>}

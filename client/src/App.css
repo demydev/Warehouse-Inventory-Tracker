@@ -194,6 +194,10 @@ tbody tr:last-child td {
   color: #173d60;
 }
 
+.list-title{
+  color: #173d60;
+}
+
 /* Mobile */
 @media (max-width: 760px) {
   .layout {
